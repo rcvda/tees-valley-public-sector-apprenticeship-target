@@ -1,0 +1,20 @@
+{
+  "title": "Tees Valley Public Sector Apprenticeship Target — a living dataset",
+  "description": "New apprenticeship starts as a percentage of headcount for ten Tees Valley anchor institutions, 2017/18 to 2021/22, against the public sector apprenticeship target of 2.3%, with England benchmarks. Source: DfE Apprenticeships and traineeships 2021/22, underlying data for public sector target organisations. Published by Redcar & Cleveland Voluntary Development Agency (RCVDA).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Neal, Peter",
+      "orcid": "0009-0005-8101-5785",
+      "affiliation": "Redcar & Cleveland Voluntary Development Agency (RCVDA)"
+    }
+  ],
+  "keywords": [
+    "apprenticeships",
+    "public sector",
+    "Tees Valley",
+    "open data"
+  ]
+}
