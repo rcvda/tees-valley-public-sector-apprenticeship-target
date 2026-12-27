@@ -1,5 +1,7 @@
 # Tees Valley Public Sector Apprenticeship Target: a living dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25689855.svg)](https://doi.org/10.5281/zenodo.25689855)
+
 The figures behind RCVDA's public sector apprenticeship target dashboard. The target asked public bodies to employ an average of at least 2.3% of their staff as new apprenticeship starts between 1 April 2017 and 31 March 2021. The dashboard covers fifteen Tees Valley public bodies (five local authorities, two fire and rescue services, Cleveland Police, three NHS foundation trusts, one clinical commissioning group, the Tees Valley Combined Authority and Teesside University), together with academy trusts that run schools in the Tees Valley.
 
 This repo is the live source the [`rcvda-apprenticeship-target`](https://github.com/rcvda/rcvda-apprenticeship-target) WordPress plugin reads over the jsDelivr CDN (`cdn.jsdelivr.net/gh/rcvda/tees-valley-public-sector-apprenticeship-target@main/data/apprenticeship-target-data.json`), with a bundled copy inside the plugin as a fallback.
@@ -38,4 +40,4 @@ There is no scheduled runner. The payload is updated by hand when a new DfE rele
 
 ## Licensing
 
-Data under `data/` is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), see `data/LICENSE`. Please cite as in `CITATION.cff`.
+Data under `data/` is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), see `data/LICENSE`. Please cite as in `CITATION.cff`. The dataset's concept DOI (all versions) is [10.5281/zenodo.25689855](https://doi.org/10.5281/zenodo.25689855).
