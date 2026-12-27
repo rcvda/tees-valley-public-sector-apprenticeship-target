@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 doi: "10.5281/zenodo.25689855"
 title: "Tees Valley Public Sector Apprenticeship Target — a living dataset"
-abstract: "New apprenticeship starts as a percentage of headcount for fifteen Tees Valley public bodies institutions, 2017/18 to 2021/22, against the public sector apprenticeship target of 2.3%, with England benchmarks (DfE Apprenticeships and traineeships 2021/22, underlying data for public sector target organisations)."
+abstract: "New apprenticeship starts as a percentage of headcount for 38 Tees Valley public bodies (15 named bodies and 23 academy trusts), 2017/18 to 2021/22, against the public sector apprenticeship target of 2.3%, with England benchmarks (DfE Apprenticeships and traineeships 2021/22, underlying data for public sector target organisations)."
 type: dataset
 authors:
   - family-names: "Neal"
